@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bus Transport Sign Up</title>
+<style>
+body{font-family:Arial;background:#eef1f5}
+.box{width:400px;margin:50px auto;background:white;
+padding:25px;border-radius:8px;box-shadow:0 2px 10px #ccc}
+h2{color:#315879}
+input{width:100%;padding:10px;margin:10px 0}
+button{background:#315879;color:white;padding:10px 20px;border:0}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Bus Transport Sign Up</h2>
+
+<form action="SignupServlet" method="post">
+
+Username:
+<input type="text" name="username" required>
+
+Password:
+<input type="password" name="password" required>
+
+Email:
+<input type="email" name="email" required>
+
+<button type="submit">Sign Up</button>
+
+</form>
+
+<p>Already registered? <a href="LoginServlet">Login</a></p>
+
+<hr>
+<small>Student: YOUR_REGISTER_NUMBER</small>
+</div>
+</body>
+</html>
